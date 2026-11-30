@@ -14,8 +14,8 @@
   "Snap's Obsidian": "1.15.1",
   "WineHQ staging": "11.23~noble-1",
   "electron@beta": "45.0.0-beta.7",
-  "runner ubuntu24": "ubuntu24/20261122.23",
-  "runner win25": "win25/20261124.341",
-  "runner ubuntu24-arm64": "ubuntu24-arm64/20261122.193",
+  "runner ubuntu24": "ubuntu24/20261129.29",
+  "runner win25": "win25/20261129.346",
+  "runner ubuntu24-arm64": "ubuntu24-arm64/20261129.199",
   "runner win11-arm64": "win11-arm64/20261006.188"
 }
