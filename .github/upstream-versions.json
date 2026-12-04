@@ -1,8 +1,8 @@
 {
   "obsidian": "1.15.1",
-  "obsidianBeta": null,
+  "obsidianBeta": "1.16.0",
   "plugins": {
-    "advanced-rename-and-delete-handler": "3.5.2",
+    "advanced-rename-and-delete-handler": "3.6.0",
     "another-name": "1.0.1",
     "breadcrumbs": "4.23.0",
     "cmdr": "0.7.1",
@@ -12,7 +12,7 @@
     "editor-breadcrumbs": "1.0.10",
     "folder-note-plugin": "0.7.3",
     "folder-notes": "1.8.28",
-    "home-launcher": "1.3.1",
+    "home-launcher": "1.4.0",
     "iconic": "1.1.11",
     "make-md": "not in the directory",
     "mononote": "1.2.2",
