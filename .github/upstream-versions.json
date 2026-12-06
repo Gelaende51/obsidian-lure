@@ -2,7 +2,7 @@
   "obsidian": "1.15.1",
   "obsidianBeta": "1.16.0",
   "plugins": {
-    "advanced-rename-and-delete-handler": "3.6.0",
+    "advanced-rename-and-delete-handler": "3.6.1",
     "another-name": "1.0.1",
     "breadcrumbs": "4.23.0",
     "cmdr": "0.7.1",
@@ -23,7 +23,7 @@
     "obsidian-hider": "1.7.1",
     "obsidian-hover-editor": "0.11.31",
     "obsidian-icon-folder": "2.14.7",
-    "obsidian-outliner": "not in the directory",
+    "obsidian-outliner": "4.12.4",
     "obsidian-path-title": "1.0.7",
     "open-tab-settings": "3.5.0",
     "pane-relief": "0.5.9",
