@@ -2,7 +2,7 @@
   "image debian:12": "sha256:1d04200c2ece1d4d75a2a6f8e11ebce7d86a2ae28b34bb2c9cbb3ee9f4953e75",
   "image ubuntu:20.04": "sha256:8feb4d8ca5354def3d8fce243717141ce31e2c428701f6682bd2fafe15388214",
   "image fedora:42": "sha256:99e203b80b1c3d8f7e161ec10a68fd02b081ef83a3963553e513c82846b97814",
-  "image archlinux:latest": "sha256:2c5ac1ad1892a11f26b77c0de62d15556ab4b11e97c166db9706f13e35ab77a7",
+  "image archlinux:latest": "sha256:7ce4d7b3fadf988721f261c0905557907eaa30f6edc3ada279b0515cdfe567bc",
   "image opensuse/leap:16.0": "sha256:d6beaafc1474b65014958cc519a5cecaa4807e7c392cd147a7884375e6d29fff",
   "image alpine:edge": "sha256:2dea97a48e36f00d50cb2bb9dda99384da355affd1e2041e85dcf20321d9cc83",
   "image dockurr/windows": "sha256:16fd7c39a3e48bb946d29c59dc6015942e5b900a1fa5d7e5552053bfc48ee2ea",
@@ -13,9 +13,9 @@
   "Flathub's Obsidian": "1.15.1",
   "Snap's Obsidian": "1.15.1",
   "WineHQ staging": "12.0~rc1~noble-1",
-  "electron@beta": "45.0.0-beta.7",
+  "electron@beta": "46.0.0-beta.1",
   "runner ubuntu24": "ubuntu24/20261129.29",
-  "runner win25": "win25/20261129.346",
-  "runner ubuntu24-arm64": "ubuntu24-arm64/20261129.199",
+  "runner win25": "win25/20261207.357",
+  "runner ubuntu24-arm64": "ubuntu24-arm64/20261207.207",
   "runner win11-arm64": "win11-arm64/20261006.188"
 }
