@@ -2,7 +2,7 @@
   "obsidian": "1.15.1",
   "obsidianBeta": "1.16.1",
   "plugins": {
-    "advanced-rename-and-delete-handler": "3.7.3",
+    "advanced-rename-and-delete-handler": "3.8.0",
     "another-name": "1.0.1",
     "breadcrumbs": "4.23.0",
     "cmdr": "0.7.3",
@@ -31,6 +31,6 @@
     "running-head": "2.1.1",
     "tab-file-path": "1.1.0",
     "table-editor-obsidian": "0.23.2",
-    "vertical-tabs": "0.18.6"
+    "vertical-tabs": "0.19.1"
   }
 }
