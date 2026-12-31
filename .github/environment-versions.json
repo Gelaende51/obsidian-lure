@@ -3,7 +3,7 @@
   "image ubuntu:20.04": "sha256:8feb4d8ca5354def3d8fce243717141ce31e2c428701f6682bd2fafe15388214",
   "image fedora:42": "sha256:99e203b80b1c3d8f7e161ec10a68fd02b081ef83a3963553e513c82846b97814",
   "image archlinux:latest": "sha256:2ae190ae22928877ca9c8c3b6f4843db3462597fea2c376958402e05715f731c",
-  "image opensuse/leap:16.0": "sha256:734e603273dd69da995c4f5cb74df6e79d093ded7b5df4240be19a2892f961d5",
+  "image opensuse/leap:16.0": "sha256:b94821957cddbf502a3fbdccc750fe5d8e5cdf939b21d519af7f39e6b6de03f8",
   "image alpine:edge": "sha256:2dea97a48e36f00d50cb2bb9dda99384da355affd1e2041e85dcf20321d9cc83",
   "image dockurr/windows": "sha256:16fd7c39a3e48bb946d29c59dc6015942e5b900a1fa5d7e5552053bfc48ee2ea",
   "Arch's obsidian": "1.16.2",
