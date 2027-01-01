@@ -13,7 +13,7 @@
   "Flathub's Obsidian": "1.16.2",
   "Snap's Obsidian": "1.16.2",
   "WineHQ staging": "12.0~rc3~noble-1",
-  "electron@beta": "46.0.0-beta.8",
+  "electron@beta": "46.0.0-beta.9",
   "runner ubuntu24": "ubuntu24/20261129.29",
   "runner win25": "win25/20261213.363",
   "runner ubuntu24-arm64": "ubuntu24-arm64/20261213.212",
